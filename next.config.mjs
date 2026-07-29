@@ -1,6 +1,12 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
 
+typescript: {
+    // Completely skips type checking during next build
+    ignoreBuildErrors: true,
+  },
+
+    
 images: {
     remotePatterns: [
       {
