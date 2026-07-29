@@ -14,11 +14,7 @@ images: {
         hostname: 'b8j5gvhvd1.ufs.sh',
       },
     ],
-  },
- outputFileTracingIncludes: {
-    '/api/**/*': ['./node_modules/.prisma/client/**/*'],
-    '/*': ['./node_modules/.prisma/client/**/*'],
-  },
+  }
 };
 
 export default nextConfig;
