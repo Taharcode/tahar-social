@@ -1,15 +1,11 @@
 /** @type {import('next').NextConfig} */
+import "dotenv/config";
 const nextConfig = {
 
   typescript: {
     // Completely skips type checking during next build
     ignoreBuildErrors: true,
   },
-  eslint: {
-    // Skips eslint during next build
-    ignoreDuringBuilds: true,
-  },
-
 
 images: {
     remotePatterns: [
