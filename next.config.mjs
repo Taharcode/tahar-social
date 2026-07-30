@@ -2,11 +2,12 @@
 import "dotenv/config";
 const nextConfig = {
 
-  typescript: {
+typescript: {
     // Completely skips type checking during next build
     ignoreBuildErrors: true,
   },
 
+    
 images: {
     remotePatterns: [
       {
@@ -14,8 +15,7 @@ images: {
         hostname: 'b8j5gvhvd1.ufs.sh',
       },
     ],
-  },
- 
+  }
 };
 
 export default nextConfig;
